@@ -161,3 +161,7 @@ td.sc{width:30px;padding-left:0;padding-right:0}
 .star{background:none;border:0;cursor:pointer;font-size:19px;line-height:1;color:#5a5a5a;padding:2px 4px;transition:transform .15s,color .15s}
 .star:hover{color:#ffc01e;transform:scale(1.2)}.star.on{color:#ffc01e}
 .empty{color:var(--mute)}.staric{color:#ffc01e}
+/* performance: skip layout/paint for rows that are off-screen */
+.topic table{content-visibility:auto;contain-intrinsic-size:auto 420px}
+table.vids tbody tr{content-visibility:auto;contain-intrinsic-size:auto 84px}
+.badge,.contest,.drow{contain:layout paint}
